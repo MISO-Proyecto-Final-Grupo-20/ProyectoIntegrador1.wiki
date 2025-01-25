@@ -2,8 +2,8 @@
 
 | Identificador | HU012 |  
 |---|---|  
-| Nombre | Creación de pedido |  
-| Descripción | Como cliente quiero crear un pedido en la aplicación móvil para adquirir productos y programar su entrega en mi ubicación. |  
+| Nombre | Creación de pedido por parte del cliente |  
+| Descripción | Como cliente quiero crear un pedido en la aplicación móvil para adquirir productos disponibles y recibirlos en mi ubicación registrada. |  
 | Criterios de aceptación |  
 | | El formulario de creación de pedido debe incluir los siguientes campos: |  
 | | - **Productos seleccionados**: Lista editable que incluya: |  
