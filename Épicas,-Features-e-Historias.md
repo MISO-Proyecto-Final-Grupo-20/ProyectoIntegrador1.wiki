@@ -12,7 +12,7 @@
 |           |             | [HU005: Consulta de reportes e informes de ventas](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU005-Consulta-de-reportes-e-informes-de-ventas) |
 |           | **Feature 2.3: Gestión de clientes** | [HU011: Registro de clientes](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU011-Registro-de-cliente) |
 |           |             | [HU014: Consulta de pedidos del cliente](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU014-Consulta-de-pedidos-del-cliente) |
-|           |             | [HU023: Inicio de sesión del cliente](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU023-Inicio-de-sesión-del-cliente-en-la-aplicación-móvil) |
+|           |             | [HU023: Inicio de sesión del cliente](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU023-Login-del-cliente-en-la-aplicaci%C3%B3n-m%C3%B3vil) |
 |           | **Feature 2.4: Creación y gestión de pedidos** | [HU012: Creación de pedido por parte del cliente](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU012-Creación-de-pedido-por-parte-del-cliente) |
 |           |             | [HU021: Creación de un pedido en línea con consulta de inventario](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU021-Creación-de-un-pedido-en-línea-con-consulta-de-inventario-en-tiempo-real) |
 | **Épica 3: Logística y rutas de entrega** | **Feature 3.1: Programación de rutas de envío** | [HU013: Programación de rutas de envío por bodega](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU013-Programación-de-rutas-de-envío-por-bodega) |
