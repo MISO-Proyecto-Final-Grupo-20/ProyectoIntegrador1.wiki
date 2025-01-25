@@ -21,3 +21,16 @@
 | | - Al completar la programación, el sistema debe confirmar con un mensaje que la ruta fue creada exitosamente. |  
 | | El sistema debe actualizar el estado de los pedidos incluidos en la ruta a "En camino". |  
 | Mockups | *(Pendiente de diseño)* |  
+
+---
+
+### Evaluación de criterios de buena historia de usuario
+
+| Criterio       | Cumple (Sí/No) | Comentarios | Realizado por |  
+|----------------|----------------|-------------|---------------|  
+| Independiente  |                |             |               |  
+| Negociable     |                |             |               |  
+| Valiosa        |                |             |               |  
+| Estimable      |                |             |               |  
+| Pequeña        |                |             |               |  
+| Verificable    |                |             |               |  
