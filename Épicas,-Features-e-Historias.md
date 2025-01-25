@@ -3,7 +3,7 @@
 | **Épica 1: Gestión de fabricantes, productos y bodegas** | **Feature 1.1: Gestión de fabricantes** | [HU001: Registro de fabricante individual](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU001-Registro-de-fabricante-individual) |
 |           |             | [HU002: Registro masivo de fabricantes](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU002-Registro-masivo-de-fabricantes) |
 |           | **Feature 1.2: Gestión de productos** | [HU006: Registro de productos](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU006-Creación-de-productos) |
-|           |             | [HU007: Compra de productos](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU007-Compra-de-productos) |
+|           |             | [HU007: Compra de productos](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU007--Compra-de-productos) |
 |           | **Feature 1.3: Gestión de bodegas** | [HU008: Creación de bodegas](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU008-Creación-de-bodegas) |
 |           |             | [HU009: Creación de ubicaciones internas de bodegas](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU009-Creación-de-ubicaciones-internas-en-la-bodega) |
 |           |             | [HU010: Ubicación de productos en bodegas](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU010-Ubicación-de-productos-en-la-bodega) |
