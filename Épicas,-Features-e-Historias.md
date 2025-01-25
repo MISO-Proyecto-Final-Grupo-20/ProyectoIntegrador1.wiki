@@ -1,0 +1,26 @@
+| **Épica** | **Feature** | **Historias de usuario** |
+|-----------|-------------|---------------|
+| **Épica 1: Gestión de fabricantes, productos y bodegas** | **Feature 1.1: Gestión de fabricantes** | [HU001: Registro de fabricante individual](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU001-Registro-de-fabricante-individual) |
+|           |             | [HU002: Registro masivo de fabricantes](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU002-Registro-masivo-de-fabricantes) |
+|           | **Feature 1.2: Gestión de productos** | [HU006: Registro de productos](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU006-Creación-de-productos) |
+|           |             | [HU007: Compra de productos](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU007-Compra-de-productos) |
+|           | **Feature 1.3: Gestión de bodegas** | [HU008: Creación de bodegas](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU008-Creación-de-bodegas) |
+|           |             | [HU009: Creación de ubicaciones internas de bodegas](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU009-Creación-de-ubicaciones-internas-en-la-bodega) |
+|           |             | [HU010: Ubicación de productos en bodegas](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU010-Ubicación-de-productos-en-la-bodega) |
+| **Épica 2: Gestión de ventas y clientes** | **Feature 2.1: Gestión de vendedores** | [HU003: Registro de vendedores](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU003-Registro-de-vendedores) |
+|           | **Feature 2.2: Gestión de planes y ventas** | [HU004: Registro de planes de ventas](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU004-Creación-de-planes-de-venta) |
+|           |             | [HU005: Consulta de reportes e informes de ventas](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU005-Consulta-de-reportes-e-informes-de-ventas) |
+|           | **Feature 2.3: Gestión de clientes** | [HU011: Registro de clientes](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU011-Registro-de-cliente) |
+|           |             | [HU014: Consulta de pedidos del cliente](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU014-Consulta-de-pedidos-del-cliente) |
+|           |             | [HU023: Inicio de sesión del cliente](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU023-Inicio-de-sesión-del-cliente-en-la-aplicación-móvil) |
+|           | **Feature 2.4: Creación y gestión de pedidos** | [HU012: Creación de pedido por parte del cliente](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU012-Creación-de-pedido-por-parte-del-cliente) |
+|           |             | [HU021: Creación de un pedido en línea con consulta de inventario](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU021-Creación-de-un-pedido-en-línea-con-consulta-de-inventario-en-tiempo-real) |
+| **Épica 3: Logística y rutas de entrega** | **Feature 3.1: Programación de rutas de envío** | [HU013: Programación de rutas de envío por bodega](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU013-Programación-de-rutas-de-envío-por-bodega) |
+|           | **Feature 3.2: Programación de rutas de vendedores** | [HU024: Programación de rutas de vendedores por bodega](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU024-Programación-de-rutas-de-vendedores-por-bodega) |
+|           | **Feature 3.3: Seguimiento de entregas** | [HU015: Consulta de entregas programadas](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU015-Consulta-de-entregas-programadas) |
+|           |             | [HU016: Consulta de detalles de una entrega programada](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU016-Consulta-de-detalles-de-una-entrega-programada) |
+| **Épica 4: Operaciones de la fuerza de ventas** | **Feature 4.1: Gestión de rutas de vendedores** | [HU018: Consulta de la ruta asignada por fecha](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU018-Consulta-de-ruta-asignada-por-fecha-en-la-aplicación-móvil-de-los-vendedores) |
+|           | **Feature 4.2: Registro de visitas** | [HU019: Registro de visita a un cliente](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU019-Registro-de-visita-a-un-cliente-en-la-aplicación-móvil-de-los-vendedores) |
+|           | **Feature 4.3: Optimización en el punto de venta** | [HU020: Procesamiento del video para recomendaciones de ubicación de productos](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU020-Procesamiento-del-video-para-recomendaciones-de-ubicación-de-productos-y-oferta-de-productos-adicionales) |
+|           | **Feature 4.4: Acceso a la aplicación** | [HU022: Inicio de sesión del vendedor](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU022-Inicio-de-sesión-del-vendedor-en-la-aplicación-móvil) |
+|           |             | [HU017: Consulta de clientes](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/HU017-Consulta-de-clientes-para-la-aplicación-móvil-de-los-vendedores) |
