@@ -21,9 +21,9 @@
 
 | Criterio | Cumple (Sí/No) | Comentarios | Realizado por |  
 |---|---|---|---|  
-| Independiente | Sí | Puede desarrollarse y probarse sin dependencia de otras historias. |   |  
-| Negociable | Sí | Permite ajustes en el diseño del formulario y la validación. |   |  
-| Valiosa | Sí | Facilita la gestión de vendedores en el sistema. |   |  
-| Estimable | Sí | Los detalles permiten una estimación razonable del esfuerzo necesario. |   |  
-| Pequeña | Sí | La historia está bien delimitada y es factible de implementar en un ciclo. |   |  
-| Verificable | Sí | Los criterios de aceptación son claros y permiten validaciones objetivas. |   |  
+| Independiente |  |   |   |  
+| Negociable |  |   |   |  
+| Valiosa |   |   |   |  
+| Estimable |  |   |   |  
+| Pequeña |  |   |   |  
+| Verificable |  |   |   |  
