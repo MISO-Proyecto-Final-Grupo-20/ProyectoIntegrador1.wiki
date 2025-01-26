@@ -22,9 +22,9 @@
 
 | Criterio | Cumple (Sí/No) | Comentarios | Realizado por |  
 |---|---|---|---|  
-| Independiente | Sí | La funcionalidad es específica y no depende de otras historias. |   |  
-| Negociable | Sí | Permite ajustes en los campos requeridos y flujos del registro. |   |  
-| Valiosa | Sí | Asegura que el inventario esté actualizado y evita desabastecimientos. |   |  
-| Estimable | Sí | Los detalles permiten una estimación razonable del esfuerzo necesario. |   |  
-| Pequeña | Sí | La tarea está claramente definida y es alcanzable en un ciclo de desarrollo. |   |  
-| Verificable | Sí | Los criterios de aceptación son claros y pueden validarse fácilmente. |   |  
+| Independiente |  |   |   |  
+| Negociable |  |   |   |  
+| Valiosa |  |   |   |  
+| Estimable |  |   |   |  
+| Pequeña |  |   |   |  
+| Verificable |  |   |   |  
