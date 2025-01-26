@@ -32,9 +32,9 @@
 
 | Criterio | Cumple (Sí/No) | Comentarios | Realizado por |  
 |---|---|---|---|  
-| Independiente | Sí | Es una funcionalidad específica que no depende de otras historias. |   |  
-| Negociable | Sí | Permite ajustes en los criterios de generación de reportes. |   |  
-| Valiosa | Sí | Proporciona información clave para la toma de decisiones estratégicas. |   |  
-| Estimable | Sí | Es factible estimar el esfuerzo necesario para implementarla. |   |  
-| Pequeña | Sí | Se enfoca en una tarea puntual y alcanzable en un ciclo de desarrollo. |   |  
-| Verificable | Sí | Los criterios de aceptación son claros y pueden validarse fácilmente. |   |  
+| Independiente |  |   |   |  
+| Negociable |  |   |   |  
+| Valiosa |  |   |   |  
+| Estimable |  |  |   |  
+| Pequeña |  |   |   |  
+| Verificable |  |   |   |  
