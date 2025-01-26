@@ -23,9 +23,9 @@
 
 | Criterio | Cumple (Sí/No) | Comentarios | Realizado por |  
 |---|---|---|---|  
-| Independiente | Sí | Esta funcionalidad es autónoma y no depende de otras historias. |   |  
-| Negociable | Sí | Permite flexibilidad en cómo se gestiona la validación del archivo CSV y el procesamiento masivo. |   |  
-| Valiosa | Sí | Agiliza significativamente el registro de múltiples fabricantes, ahorrando tiempo al administrador. |   |  
-| Estimable | Sí | Es posible estimar el esfuerzo para la implementación del procesamiento masivo. |   |  
-| Pequeña | Sí | Aunque implica manejo masivo, la historia está delimitada a una tarea específica. |   |  
-| Verificable | Sí | Los criterios de aceptación son claros y permiten pruebas específicas. |   |  
+| Independiente |  |  |   |  
+| Negociable |  |   |   |  
+| Valiosa |  |  |   |  
+| Estimable |  |   |   |  
+| Pequeña |  |   |   |  
+| Verificable |  |   |   |  
