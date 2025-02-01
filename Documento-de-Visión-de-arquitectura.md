@@ -14,3 +14,15 @@ Los diferentes stakeholders del sistema tienen objetivos específicos según su 
 - **Director de Logística de CCP**: Mejorar la planificación y ejecución de rutas de entrega para optimizar costos operativos y reducir tiempos de distribución, asegurando un cumplimiento eficiente de las entregas.
 - **Los tenderos**: Acceder de manera ágil a la compra de productos, asegurando disponibilidad en tiempo y forma, con información clara sobre sus pedidos y entregas.
 - **Los vendedores**: Mejorar la gestión de clientes y optimizar su labor comercial con información en tiempo real sobre inventarios, pedidos y oportunidades de venta.
+
+## 3. Identificación de riesgos
+
+El diseño de la arquitectura presenta los siguientes riesgos:
+
+- **Escalabilidad**: Posibles limitaciones en el crecimiento del sistema, afectando el rendimiento y la disponibilidad.
+- **Desempeño**: Latencia en consultas de inventario y rutas de entrega que impacte la experiencia del usuario.
+- **Disponibilidad**: Falta de mecanismos de tolerancia a fallos que afecten la continuidad del negocio.
+- **Seguridad**: Riesgos de filtración o corrupción de datos sensibles de clientes y operaciones.
+- **Consistencia de datos**: Inconsistencias entre módulos que afecten la información de pedidos y entregas.
+- **Optimización de rutas**: Complejidad en la planificación eficiente de entregas en tiempo real.
+
