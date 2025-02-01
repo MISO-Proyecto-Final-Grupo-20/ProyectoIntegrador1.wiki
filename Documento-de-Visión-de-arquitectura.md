@@ -6,14 +6,16 @@ La falta de automatización y centralización de los procesos de fabricantes, cl
 
 ## 2. Objetivos de los stakeholders
 
-Los diferentes stakeholders del sistema tienen objetivos específicos según su rol dentro del negocio:
+El negocio ha definido los siguientes objetivos estratégicos:
 
-- **Director de CCP**: Obtener visibilidad sobre el desempeño global del negocio, asegurando la eficiencia operativa y la optimización de los procesos comerciales.
-- **Director de Compras**: Garantizar un abastecimiento eficiente, optimizando la adquisición de productos y asegurando niveles adecuados de inventario para evitar desabastecimientos o sobrestocks.
-- **Directora de Ventas de CCP**: Aumentar la eficiencia en la gestión comercial, facilitando la generación y seguimiento de pedidos, mejorando la relación con los clientes y optimizando la fuerza de ventas.
-- **Director de Logística de CCP**: Mejorar la planificación y ejecución de rutas de entrega para optimizar costos operativos y reducir tiempos de distribución, asegurando un cumplimiento eficiente de las entregas.
-- **Los tenderos**: Acceder de manera ágil a la compra de productos, asegurando disponibilidad en tiempo y forma, con información clara sobre sus pedidos y entregas.
-- **Los vendedores**: Mejorar la gestión de clientes y optimizar su labor comercial con información en tiempo real sobre inventarios, pedidos y oportunidades de venta.
+1. Incrementar la participación en el mercado en un 3% en los países en los que CCP tiene presencia en los próximos 4 años.
+2. Aumentar la cobertura geográfica dentro de los países, alcanzando al menos el 20% de las ciudades intermedias en los próximos 4 años.
+3. Reducir en 10% los errores de logística en los siguientes 2 años.
+4. Reducir en 60% las pérdidas de productos vencidos en el próximo año.
+5. Reducir en 20% los inventarios en las bodegas en el próximo año.
+6. Reducir en 15% las órdenes con inventario insuficiente en el próximo año.
+7. Reducir en 50% las pérdidas de productos por robos en el próximo año.
+
 
 ## 3. Identificación de riesgos
 
