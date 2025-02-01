@@ -2,4 +2,4 @@
 
 [Épicas, features e historias de usuario](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/%C3%89picas,-Features-e-Historias)
 
-
+[Documento de alcance del proyecto - EDT](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Documento-de-alcance-%E2%80%90-EDT-del-proyecto)
