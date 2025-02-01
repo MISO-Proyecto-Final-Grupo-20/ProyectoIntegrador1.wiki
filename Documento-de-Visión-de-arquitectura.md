@@ -28,3 +28,20 @@ El diseño de la arquitectura presenta los siguientes riesgos:
 - **Consistencia de datos**: Inconsistencias entre módulos que afecten la información de pedidos y entregas.
 - **Optimización de rutas**: Complejidad en la planificación eficiente de entregas en tiempo real.
 
+## 4. Restricciones de negocio y tecnología
+
+1. La definición de arquitectura y las pruebas de concepto deben realizarse en 8 semanas.
+2. La aplicación debe ser desarrollada en 8 semanas a partir de la aprobación de las pruebas de concepto.
+3. El equipo de arquitectura deberá estar conformado por 4 ingenieros que trabajarán 8 semanas en la definición de la arquitectura y pruebas de concepto.
+4. El equipo de desarrollo deberá estar conformado por 4 ingenieros que trabajarán 8 semanas en el desarrollo del producto para pruebas de usuarios.
+5. El alcance del prototipo del producto será acordado con el cliente.
+6. La aplicación debe constar de:
+   - Una aplicación web para proveedores y logística.
+   - Una aplicación móvil para los vendedores.
+   - Una aplicación móvil para los clientes.
+7. La aplicación se debe desplegar en un proveedor de nube pública.
+8. El diseño de la arquitectura debe facilitar la integración con sistemas externos en el futuro, sin requerir modificaciones estructurales significativas.
+9. Las aplicaciones móviles deben ser compatibles con dispositivos de gama media y baja, asegurando su accesibilidad para vendedores y tenderos en diversas condiciones tecnológicas.
+10. El acceso a la aplicación web debe estar optimizado para distintos navegadores modernos, evitando incompatibilidades con versiones recientes de Chrome, Edge y Firefox.
+
+
