@@ -44,4 +44,30 @@ El diseño de la arquitectura presenta los siguientes riesgos:
 9. Las aplicaciones móviles deben ser compatibles con dispositivos de gama media y baja, asegurando su accesibilidad para vendedores y tenderos en diversas condiciones tecnológicas.
 10. El acceso a la aplicación web debe estar optimizado para distintos navegadores modernos, evitando incompatibilidades con versiones recientes de Chrome, Edge y Firefox.
 
+## 5. Esfuerzo estimado para la construcción de la aplicación
+
+### **Fase 1: Definición de arquitectura y pruebas de concepto**  
+- La fase de arquitectura y pruebas de concepto tendrá una duración de **8 semanas**.  
+- El equipo de arquitectura estará conformado por **4 ingenieros** dedicados a la definición de la arquitectura, pruebas de concepto y validación de tecnologías.  
+- Cada ingeniero tendrá una dedicación de **12 horas semanales**, lo que equivale a **96 horas por ingeniero** durante la fase de arquitectura.  
+- Durante esta fase, se definirán los lineamientos técnicos, restricciones de arquitectura y estrategias de despliegue.  
+
+**Esfuerzo total en esta fase:** **384 horas-hombre**.  
+
+---
+
+### **Fase 2: Desarrollo del sistema**  
+- El desarrollo de la aplicación se llevará a cabo en un período de **8 semanas** posteriores a la finalización de la fase de arquitectura.  
+- El equipo de desarrollo estará conformado por **4 ingenieros** dedicados a la implementación de la aplicación web y las aplicaciones móviles.  
+- Cada ingeniero tendrá una dedicación de **12 horas semanales**, lo que equivale a **96 horas por ingeniero** durante la fase de desarrollo.  
+- Se destinarán horas específicas para la realización de **pruebas manuales** en cada ciclo de desarrollo.
+- La finalización del desarrollo permitirá realizar pruebas de usuario antes de su implementación en producción.  
+
+**Esfuerzo total en esta fase:** **384 horas-hombre**.  
+
+---
+
+### **Esfuerzo total estimado del proyecto:** **768 horas-hombre**.  
+(384 horas en la fase de arquitectura + 384 horas en la fase de desarrollo).  
+
 
