@@ -10,9 +10,12 @@
 
 [Documento de alcance del proyecto - EDT](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Documento-de-alcance-%E2%80%90-EDT-del-proyecto)
 
+[Estrategia de pruebas](https://github.com/user-attachments/files/18634504/Estrategia.de.pruebas.pdf)
+
 [Visión de arquitectura](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Documento-de-Visi%C3%B3n-de-arquitectura)
 
 [Backlog de historias de arquitectura](https://github.com/users/augusto-romero-arango/projects/3/views/1)
+
 
 
 
