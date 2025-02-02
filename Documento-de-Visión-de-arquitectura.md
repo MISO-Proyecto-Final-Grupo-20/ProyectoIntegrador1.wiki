@@ -28,25 +28,30 @@ El diseño de la arquitectura presenta los siguientes riesgos:
 - **Consistencia de datos**: Inconsistencias entre módulos que afecten la información de pedidos y entregas.
 - **Optimización de rutas**: Complejidad en la planificación eficiente de entregas en tiempo real.
 
-## 4. Restricciones de negocio y tecnología
+## 4. Restricciones
+
+### 4.1 Restricciones de negocio
 
 1. La definición de arquitectura y las pruebas de concepto deben realizarse en 8 semanas.
 2. La aplicación debe ser desarrollada en 8 semanas a partir de la aprobación de las pruebas de concepto.
 3. El equipo de arquitectura deberá estar conformado por 4 ingenieros que trabajarán 8 semanas en la definición de la arquitectura y pruebas de concepto.
 4. El equipo de desarrollo deberá estar conformado por 4 ingenieros que trabajarán 8 semanas en el desarrollo del producto para pruebas de usuarios.
 5. El alcance del prototipo del producto será acordado con el cliente.
-6. La aplicación debe constar de:
+
+### 4.2 Restricciones de tecnología
+
+1. La aplicación debe constar de:
    - Una aplicación web para proveedores y logística.
    - Una aplicación móvil para los vendedores.
    - Una aplicación móvil para los clientes.
-7. La aplicación se debe desplegar en un proveedor de nube pública.
-8. El diseño de la arquitectura debe facilitar la integración con sistemas externos en el futuro, sin requerir modificaciones estructurales significativas.
-9. Las aplicaciones móviles deben ser compatibles con dispositivos de gama media y baja, asegurando su accesibilidad para vendedores y tenderos en diversas condiciones tecnológicas.
-10. El acceso a la aplicación web debe estar optimizado para distintos navegadores modernos, evitando incompatibilidades con versiones recientes de Chrome, Edge y Firefox.
+2. La aplicación se debe desplegar en un proveedor de nube pública.
+3. El diseño de la arquitectura debe facilitar la integración con sistemas externos en el futuro, sin requerir modificaciones estructurales significativas.
+4. Las aplicaciones móviles deben ser compatibles con dispositivos de gama media y baja, asegurando su accesibilidad para vendedores y tenderos en diversas condiciones tecnológicas.
+5. El acceso a la aplicación web debe estar optimizado para distintos navegadores modernos, evitando incompatibilidades con versiones recientes de Chrome, Edge y Firefox.
 
 ## 5. Esfuerzo estimado para la construcción de la aplicación
 
-### **Fase 1: Definición de arquitectura y pruebas de concepto**  
+### Fase 1: Definición de arquitectura y pruebas de concepto  
 - La fase de arquitectura y pruebas de concepto tendrá una duración de **8 semanas**.  
 - El equipo de arquitectura estará conformado por **4 ingenieros** dedicados a la definición de la arquitectura, pruebas de concepto y validación de tecnologías.  
 - Cada ingeniero tendrá una dedicación de **12 horas semanales**, lo que equivale a **96 horas por ingeniero** durante la fase de arquitectura.  
@@ -56,7 +61,7 @@ El diseño de la arquitectura presenta los siguientes riesgos:
 
 ---
 
-### **Fase 2: Desarrollo del sistema**  
+### Fase 2: Desarrollo del sistema  
 - El desarrollo de la aplicación se llevará a cabo en un período de **8 semanas** posteriores a la finalización de la fase de arquitectura.  
 - El equipo de desarrollo estará conformado por **4 ingenieros** dedicados a la implementación de la aplicación web y las aplicaciones móviles.  
 - Cada ingeniero tendrá una dedicación de **12 horas semanales**, lo que equivale a **96 horas por ingeniero** durante la fase de desarrollo.  
@@ -67,7 +72,20 @@ El diseño de la arquitectura presenta los siguientes riesgos:
 
 ---
 
-### **Esfuerzo total estimado del proyecto:** **768 horas-hombre**.  
+### Esfuerzo total estimado del proyecto:** **768 horas-hombre  
 (384 horas en la fase de arquitectura + 384 horas en la fase de desarrollo).  
+
+## 6. Modelo de contexto de la aplicación
+![image](https://github.com/user-attachments/assets/278fe091-8425-46b8-b7c4-510a266144a6)
+
+## 7. Modelo de dominio de la aplicación
+![image](https://github.com/user-attachments/assets/01011d0e-d791-4b6b-ba21-82e8b5fe60fa)
+
+## 8. Modelo de componentes de la aplicación
+![image](https://github.com/user-attachments/assets/a7809deb-9a39-4a38-bad5-c8361ab9496b)
+
+## 9. Modelo de despliegue de la aplicación
+![image](https://github.com/user-attachments/assets/79be04d4-6848-4735-94b1-42b82902ee86)
+
 
 
