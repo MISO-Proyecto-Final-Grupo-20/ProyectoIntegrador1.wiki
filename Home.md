@@ -6,6 +6,8 @@
 
 [Documento de alcance del proyecto - EDT](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Documento-de-alcance-%E2%80%90-EDT-del-proyecto)
 
+[Visión de arquitectura](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Documento-de-Visi%C3%B3n-de-arquitectura)
+
 
 
 
