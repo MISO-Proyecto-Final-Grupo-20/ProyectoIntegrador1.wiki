@@ -7,3 +7,5 @@
 [Visión de arquitectura](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Documento-de-Visi%C3%B3n-de-arquitectura)
 
 [Backlog de historias de arquitectura](https://github.com/users/augusto-romero-arango/projects/3/views/1)
+
+[Backlog de historias de usuario del proyecto](https://github.com/users/augusto-romero-arango/projects/4/views/1)
