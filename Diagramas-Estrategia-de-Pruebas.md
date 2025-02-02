@@ -5,7 +5,8 @@
 ![Modelo de Datos](https://github.com/user-attachments/assets/a3987762-0228-4cb3-a04c-3d497c53f233)  
 
 ### Diagrama de Contexto  
-![Diagrama de Contexto](https://github.com/user-attachments/assets/c6b2a278-01cf-4f3b-aec8-a8ad6496cbb7)  
+![image](https://github.com/user-attachments/assets/a7809deb-9a39-4a38-bad5-c8361ab9496b)
+
 
 ### Modelo GUI  
 ![Modelo GUI](https://github.com/user-attachments/assets/702c9dc5-8aca-4c73-91e7-664739d8c1f0)  
