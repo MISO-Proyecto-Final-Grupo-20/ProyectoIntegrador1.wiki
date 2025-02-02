@@ -16,6 +16,8 @@
 
 [Backlog de historias de arquitectura](https://github.com/users/augusto-romero-arango/projects/3/views/1)
 
+[Backlog de historias de usuario del proyecto](https://github.com/users/augusto-romero-arango/projects/4/views/1)
+
 
 
 
