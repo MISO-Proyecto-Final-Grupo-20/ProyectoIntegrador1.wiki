@@ -75,17 +75,17 @@ El diseño de la arquitectura presenta los siguientes riesgos:
 ### Esfuerzo total estimado del proyecto:** **768 horas-hombre  
 (384 horas en la fase de arquitectura + 384 horas en la fase de desarrollo).  
 
-## 6. Modelo de contexto de la aplicación
-![image](https://github.com/user-attachments/assets/278fe091-8425-46b8-b7c4-510a266144a6)
+## 6. Modelo de contexto de la aplicación (Actualizado semana 3)
+![image](https://github.com/user-attachments/assets/b2ff7c65-67ea-4666-a8e1-0678d75f0a42)
 
 ## 7. Modelo de dominio de la aplicación
 ![image](https://github.com/user-attachments/assets/01011d0e-d791-4b6b-ba21-82e8b5fe60fa)
 
-## 8. Modelo de componentes de la aplicación
-![image](https://github.com/user-attachments/assets/a7809deb-9a39-4a38-bad5-c8361ab9496b)
+## 8. Modelo de componentes de la aplicación (Actualizado semana 3)
+![image](https://github.com/user-attachments/assets/7decdb70-5da3-4358-a85e-5bc300f98114)
 
-## 9. Modelo de despliegue de la aplicación
-![image](https://github.com/user-attachments/assets/79be04d4-6848-4735-94b1-42b82902ee86)
+## 9. Modelo de despliegue de la aplicación (Actualizado semana 3)
+![image](https://github.com/user-attachments/assets/9beca800-f6e4-48a3-ad89-d0abc956bded)
 
 
 
