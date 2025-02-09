@@ -16,7 +16,7 @@
 ### Frontend Web (Angular 18)
 - **Framework para pruebas unitarias:** Jasmine y Karma.
 - **Framework para pruebas E2E:** Cypress.
-- **Internacionalización:** Uso de [[@angular/localize](https://angular.io/guide/i18n)](https://angular.io/guide/i18n) para manejar múltiples idiomas de forma nativa.
+- **Internacionalización:** Uso de [@angular/localize](https://angular.io/guide/i18n) para manejar múltiples idiomas de forma nativa.
 
 **Estrategia de pruebas:**
 - Pruebas unitarias con Jasmine y Karma para validar componentes y servicios individuales.
