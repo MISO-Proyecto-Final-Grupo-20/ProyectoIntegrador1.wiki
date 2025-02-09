@@ -23,6 +23,8 @@
 
 La velocidad del equipo es: **20 puntos por semana**
 
+[Actualización de la visión de arquitectura](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Documento-de-Visi%C3%B3n-de-arquitectura)
+
 [Escenarios de calidad asociados a Historias de Usuario](https://github.com/users/augusto-romero-arango/projects/3/views/1)
 
 [Historias de usuario detalladas y priorizadas con atributos de calidad](https://github.com/users/augusto-romero-arango/projects/4/views/8)
