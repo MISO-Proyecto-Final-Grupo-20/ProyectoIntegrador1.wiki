@@ -16,7 +16,7 @@
 ### Frontend Web (Angular 18)
 - **Framework para pruebas unitarias:** Jasmine y Karma.
 - **Framework para pruebas E2E:** Cypress.
-- **Internacionalización:** Uso de [@angular/localize](https://angular.io/guide/i18n) para manejar múltiples idiomas de forma nativa.
+- **Internacionalización:** Uso de @angular/localize para manejar múltiples idiomas de forma nativa.
 
 **Estrategia de pruebas:**
 - Pruebas unitarias con Jasmine y Karma para validar componentes y servicios individuales.
@@ -26,8 +26,8 @@
 - **Framework para pruebas:**
   - Jasmine y Karma para pruebas unitarias.
   - Cypress para pruebas E2E, reutilizando configuraciones del frontend web.
-- **Internacionalización:** Uso de [[@angular/localize](https://angular.io/guide/i18n)](https://angular.io/guide/i18n) para mantener consistencia con la versión web.
-- **Pruebas automatizadas en dispositivos:** Uso manual de [[Firebase Test Lab](https://firebase.google.com/products/test-lab)](https://firebase.google.com/products/test-lab) para ejecutar pruebas en dispositivos reales y emuladores.
+- **Internacionalización:**@angular/localize**
+- **Pruebas automatizadas en dispositivos:** Uso manual de [Firebase Test Lab](https://firebase.google.com/products/test-lab) para ejecutar pruebas en dispositivos reales y emuladores.
 
 ---
 
