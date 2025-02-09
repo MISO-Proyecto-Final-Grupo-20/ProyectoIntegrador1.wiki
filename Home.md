@@ -19,7 +19,7 @@
 [Backlog de historias de usuario del proyecto](https://github.com/users/augusto-romero-arango/projects/4/views/1)
 
 
-## Entregas semana 2
+## Entregas semana 3
 
 [Definición de frameworks y ambientes](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Definici%C3%B3n-de-frameworks-y-ambientes)
 
