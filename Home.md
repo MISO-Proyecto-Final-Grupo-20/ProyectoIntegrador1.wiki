@@ -29,6 +29,8 @@ La velocidad del equipo es: **20 puntos por semana**
 
 [Historias de usuario detalladas y priorizadas con atributos de calidad](https://github.com/users/augusto-romero-arango/projects/4/views/8)
 
+[Estrategia de pruebas semana 3](https://github.com/user-attachments/files/18726518/Estrategia.de.pruebas.pdf)
+
 [Definición de frameworks y ambientes](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Definici%C3%B3n-de-frameworks-y-ambientes)
 
 
