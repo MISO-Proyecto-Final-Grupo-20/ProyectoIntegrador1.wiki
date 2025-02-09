@@ -3,9 +3,9 @@
 ## **1. Framework para Pruebas**
 
 ### Backend
-- **Framework para pruebas unitarias:** [[xUnit](https://xunit.net/)](https://xunit.net/)
-- **Framework para pruebas de integración:** [[Cypress](https://www.cypress.io/)](https://www.cypress.io/)
-- **Framework para pruebas de carga:** [[k6](https://k6.io/)](https://k6.io/)
+- **Framework para pruebas unitarias:** [xUnit](https://xunit.net/)
+- **Framework para pruebas de integración:** [Cypress](https://www.cypress.io/)
+- **Framework para pruebas de carga:** [k6](https://k6.io/)
 
 **Estrategia de pruebas:**
 - Las pruebas estarán separadas por tipo:
@@ -35,11 +35,11 @@
 
 ### Plataforma Cloud
 - **Proveedor:** Azure.
-- **Servicio utilizado:** [[Azure Kubernetes Service (AKS)](https://azure.microsoft.com/en-us/services/kubernetes-service/)](https://azure.microsoft.com/en-us/services/kubernetes-service/).
+- **Servicio utilizado:** [Azure Kubernetes Service (AKS)](https://azure.microsoft.com/en-us/services/kubernetes-service/).
 - **Lenguaje y Framework:** Backend construido en **.NET 9**.
 
 ### Herramientas para Pruebas
-- **Pruebas de API:** Uso de [[Postman](https://www.postman.com/)](https://www.postman.com/) para pruebas manuales y validaciones.
+- **Pruebas de API:** Uso de [Postman](https://www.postman.com/) para pruebas manuales y validaciones.
 - **Pruebas de carga:** Uso de k6 para evaluar el rendimiento de los servicios alojados en AKS.
 - **Herramientas de monitoreo:** Utilización de las herramientas integradas del portal de Azure para analizar métricas y logs del rendimiento durante y después de las pruebas.
 
