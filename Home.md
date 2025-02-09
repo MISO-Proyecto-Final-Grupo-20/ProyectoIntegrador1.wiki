@@ -19,7 +19,9 @@
 [Backlog de historias de usuario del proyecto](https://github.com/users/augusto-romero-arango/projects/4/views/1)
 
 
+## Entregas semana 2
 
+[Definición de frameworks y ambientes]
 
 
 
