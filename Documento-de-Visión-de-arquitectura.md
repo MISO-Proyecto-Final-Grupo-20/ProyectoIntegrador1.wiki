@@ -81,8 +81,9 @@ El diseño de la arquitectura presenta los siguientes riesgos:
 ## 7. Modelo de dominio de la aplicación (Actualizado semana 4)
 ![image](https://github.com/user-attachments/assets/dc844f16-0158-4ada-a0f0-fbf36e77a4d1)
 
-## 8. Modelo de componentes de la aplicación (Actualizado semana 3)
-![image](https://github.com/user-attachments/assets/7decdb70-5da3-4358-a85e-5bc300f98114)
+## 8. Modelo de componentes de la aplicación (Actualizado semana 4)
+![image](https://github.com/user-attachments/assets/95fe3f8b-18ef-4ebf-b0a5-915bcadd58f8)
+
 
 ## 9. Modelo de despliegue de la aplicación (Actualizado semana 4)
 ![image](https://github.com/user-attachments/assets/30484e5a-edeb-4d39-9d35-04904682e66d)
