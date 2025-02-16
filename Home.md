@@ -34,7 +34,7 @@ La velocidad del equipo es: **20 puntos por semana**
 [Definición de frameworks y ambientes](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Definici%C3%B3n-de-frameworks-y-ambientes)
 
 ## Entregas semana 4
-
+[Actualización modelo de dominio con detalle en diagrama de clases](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Documento-de-Visi%C3%B3n-de-arquitectura#7-modelo-de-dominio-de-la-aplicaci%C3%B3n-actualizado-semana-4)
 
 
 
