@@ -37,6 +37,7 @@ La velocidad del equipo es: **20 puntos por semana**
 [Actualización modelo de dominio con detalle en diagrama de clases](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Documento-de-Visi%C3%B3n-de-arquitectura#7-modelo-de-dominio-de-la-aplicaci%C3%B3n-actualizado-semana-4)
 
 
+[Tacticas de disponibilidad.pdf](https://github.com/user-attachments/files/18816483/Tacticas.de.disponibilidad.pdf)
 
 
 
