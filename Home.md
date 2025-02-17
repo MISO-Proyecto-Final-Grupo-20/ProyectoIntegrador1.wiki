@@ -34,10 +34,10 @@ La velocidad del equipo es: **20 puntos por semana**
 [Definición de frameworks y ambientes](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Definici%C3%B3n-de-frameworks-y-ambientes)
 
 ## Entregas semana 4
-[Actualización modelo de dominio con detalle en diagrama de clases](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Documento-de-Visi%C3%B3n-de-arquitectura#7-modelo-de-dominio-de-la-aplicaci%C3%B3n-actualizado-semana-4)
+Avances en las definiciones de arquitectura del sistema.
 
+[Actualización de la visión de arquitectura](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Documento-de-Visi%C3%B3n-de-arquitectura#7-modelo-de-dominio-de-la-aplicaci%C3%B3n-actualizado-semana-4)
 
 [Tacticas de disponibilidad.pdf](https://github.com/user-attachments/files/18816483/Tacticas.de.disponibilidad.pdf)
 
-
-
+[ExperimentoHU012-HA09-HA10.pdf](https://github.com/user-attachments/files/18817093/ExperimentoHU012-HA09-HA10.pdf)
