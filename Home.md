@@ -41,3 +41,5 @@ Avances en las definiciones de arquitectura del sistema.
 [Tacticas de disponibilidad.pdf](https://github.com/user-attachments/files/18816483/Tacticas.de.disponibilidad.pdf)
 
 [ExperimentoHU012-HA09-HA10.pdf](https://github.com/user-attachments/files/18817093/ExperimentoHU012-HA09-HA10.pdf)
+
+[Avance del proyecto](https://github.com/users/augusto-romero-arango/projects/1/views/1)
