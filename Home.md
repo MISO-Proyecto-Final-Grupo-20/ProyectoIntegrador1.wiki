@@ -53,9 +53,9 @@ Avances en las definiciones de arquitectura del sistema.
 
 [Tacticas de confiabilidad.pdf](https://github.com/user-attachments/files/18935480/Tacticas.de.confiabilidad.pdf)
 
-[ExperimentoHU012-HA10.pdf](https://github.com/user-attachments/files/18935055/ExperimentoHU012-HA10.pdf)
+[Experimento disponibilidad HU012.pdf](https://github.com/user-attachments/files/18935055/ExperimentoHU012-HA10.pdf)
 
-[ExperimentoHU021.pdf](https://github.com/user-attachments/files/18935056/ExperimentoHU021.pdf)
+[Experimento confiabilidad HU021.pdf](https://github.com/user-attachments/files/18935056/ExperimentoHU021.pdf)
 
 
 [Avance del proyecto](https://github.com/users/augusto-romero-arango/projects/1/views/1)
