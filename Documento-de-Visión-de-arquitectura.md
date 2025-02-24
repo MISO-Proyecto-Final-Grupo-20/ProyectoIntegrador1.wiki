@@ -85,8 +85,9 @@ El diseño de la arquitectura presenta los siguientes riesgos:
 ![image](https://github.com/user-attachments/assets/95fe3f8b-18ef-4ebf-b0a5-915bcadd58f8)
 
 
-## 9. Modelo de despliegue de la aplicación (Actualizado semana 4)
-![image](https://github.com/user-attachments/assets/30484e5a-edeb-4d39-9d35-04904682e66d)
+## 9. Modelo de despliegue de la aplicación (Actualizado semana 5)
+![image](https://github.com/user-attachments/assets/683a3aa7-44e9-4d4a-a502-2761f114f714)
+
 
 
 
