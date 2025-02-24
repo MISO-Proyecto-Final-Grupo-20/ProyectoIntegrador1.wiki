@@ -43,3 +43,20 @@ Avances en las definiciones de arquitectura del sistema.
 [ExperimentoHU012-HA09-HA10.pdf](https://github.com/user-attachments/files/18817093/ExperimentoHU012-HA09-HA10.pdf)
 
 [Avance del proyecto](https://github.com/users/augusto-romero-arango/projects/1/views/1)
+
+## Entregas semana 5
+Avances en las definiciones de arquitectura del sistema.
+
+[Visión de arquitectura definitva](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Documento-de-Visi%C3%B3n-de-arquitectura#7-modelo-de-dominio-de-la-aplicaci%C3%B3n-actualizado-semana-4)
+
+[Tacticas de disponibilidad.pdf](https://github.com/user-attachments/files/18816483/Tacticas.de.disponibilidad.pdf)
+
+[Tacticas de confiabilidad.pdf](https://github.com/user-attachments/files/18935480/Tacticas.de.confiabilidad.pdf)
+
+[ExperimentoHU012-HA10.pdf](https://github.com/user-attachments/files/18935055/ExperimentoHU012-HA10.pdf)
+
+[ExperimentoHU021.pdf](https://github.com/user-attachments/files/18935056/ExperimentoHU021.pdf)
+
+
+[Avance del proyecto](https://github.com/users/augusto-romero-arango/projects/1/views/1)
+
