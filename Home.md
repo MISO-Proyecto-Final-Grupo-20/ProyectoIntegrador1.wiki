@@ -63,7 +63,15 @@ Avances en las definiciones de arquitectura del sistema.
 ## Entregas semana 6
 Avances en experimentos y prototipos ux
 
-[Avance Prototipo web](https://www.figma.com/proto/QH7MPHKiY4KoqBtDTnYqIL/Proyecto-CCP---StoreFlow?node-id=7-363&p=f&t=uih459TUkbh2dBpW-1&scaling=min-zoom&content-scaling=fixed&page-id=7%3A355&starting-point-node-id=13%3A8839)
+[Referentes de diseño](https://www.figma.com/design/QH7MPHKiY4KoqBtDTnYqIL/Proyecto-CCP---StoreFlow?node-id=1-171)
+
+[Avance design system](https://www.figma.com/design/QH7MPHKiY4KoqBtDTnYqIL/Proyecto-CCP---StoreFlow?node-id=1-170)
+
+[Avance del prototipo web](https://www.figma.com/proto/QH7MPHKiY4KoqBtDTnYqIL/Proyecto-CCP---StoreFlow?node-id=13-8839&p=f&t=uih459TUkbh2dBpW-1&scaling=min-zoom&content-scaling=fixed&page-id=7%3A355&starting-point-node-id=13%3A8839)
+
+[Avance del prototipo app móvil](https://www.figma.com/proto/QH7MPHKiY4KoqBtDTnYqIL/Proyecto-CCP---StoreFlow?node-id=7-6437&p=f&t=wHCbceuQJn0XCpfP-0&scaling=min-zoom&content-scaling=fixed&page-id=7%3A6337&starting-point-node-id=7%3A6437)
+
+[Figma de los diseños de la aplicación web y movil](https://www.figma.com/design/QH7MPHKiY4KoqBtDTnYqIL/Proyecto-CCP---StoreFlow?node-id=1-171&t=wHCbceuQJn0XCpfP-1)
 
 [Avance construcción Experimento hu012](https://github.com/augusto-romero-arango/ProyectoIntegrador1/tree/main/experimento-hu012-ha10)
 
