@@ -77,3 +77,5 @@ Avances en experimentos y prototipos ux
 
 [Avance construcción Experimento hu021](https://github.com/augusto-romero-arango/ProyectoIntegrador1/tree/main/experimento-hu021)
 
+[Estrategia de pruebas actualizada](https://github.com/user-attachments/files/19046177/Estrategia.de.pruebas.docx)
+
