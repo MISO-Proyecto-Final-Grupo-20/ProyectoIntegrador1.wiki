@@ -79,3 +79,5 @@ Avances en experimentos y prototipos ux
 
 [Estrategia de pruebas actualizada](https://github.com/user-attachments/files/19046177/Estrategia.de.pruebas.docx)
 
+[Avance del proyecto](https://github.com/users/augusto-romero-arango/projects/1/views/1)
+
