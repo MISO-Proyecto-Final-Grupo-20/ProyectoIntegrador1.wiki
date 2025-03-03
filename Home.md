@@ -64,6 +64,8 @@ Avances en las definiciones de arquitectura del sistema.
 Avances en experimentos y prototipos ux
 
 [Avance Prototipo web](https://www.figma.com/proto/QH7MPHKiY4KoqBtDTnYqIL/Proyecto-CCP---StoreFlow?node-id=7-363&p=f&t=uih459TUkbh2dBpW-1&scaling=min-zoom&content-scaling=fixed&page-id=7%3A355&starting-point-node-id=13%3A8839)
+
 [Avance construcción Experimento hu012](https://github.com/augusto-romero-arango/ProyectoIntegrador1/tree/main/experimento-hu012-ha10)
+
 [Avance construcción Experimento hu021](https://github.com/augusto-romero-arango/ProyectoIntegrador1/tree/main/experimento-hu021)
 
