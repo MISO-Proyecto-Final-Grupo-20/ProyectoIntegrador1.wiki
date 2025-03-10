@@ -91,3 +91,5 @@ Avances en experimentos y prototipos ux
 
 [Backlog priorizado definitivo](https://github.com/users/augusto-romero-arango/projects/4/views/8)
 
+[Prototipos aplicación web y móviles](https://www.figma.com/proto/TEmk2lMSLS7uUc9sIcqXng/StoreFlow---Grupo-20?t=BIugYiJyUna7arIp-1)
+
