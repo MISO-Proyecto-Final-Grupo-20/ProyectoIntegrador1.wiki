@@ -89,5 +89,5 @@ Avances en experimentos y prototipos ux
 
 ## Entregas semana 7
 
-[Baclog priorizado definitivo] (https://github.com/users/augusto-romero-arango/projects/4/views/8)
+[Backlog priorizado definitivo](https://github.com/users/augusto-romero-arango/projects/4/views/8)
 
