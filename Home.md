@@ -84,5 +84,6 @@ Avances en experimentos y prototipos ux
 ## Entregas semana 6
 
 [Instrucciones ejecución Experimentos de Resiliencia HU021](https://github.com/augusto-romero-arango/ProyectoIntegrador1/blob/main/experimento-hu021/README.md)
+
 [Resultados Experimentos de Resiliencia HU021](https://github.com/user-attachments/files/19153490/Resultados_Experimentos_resiliencia_hu021.pdf)
 
