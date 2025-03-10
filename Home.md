@@ -87,3 +87,7 @@ Avances en experimentos y prototipos ux
 
 [Resultados Experimentos de Resiliencia HU021](https://github.com/user-attachments/files/19153490/Resultados_Experimentos_resiliencia_hu021.pdf)
 
+## Entregas semana 7
+
+[Baclog priorizado definitivo] (https://github.com/users/augusto-romero-arango/projects/4/views/8)
+
