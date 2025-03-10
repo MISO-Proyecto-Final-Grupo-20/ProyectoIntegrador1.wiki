@@ -81,11 +81,6 @@ Avances en experimentos y prototipos ux
 
 [Avance del proyecto](https://github.com/users/augusto-romero-arango/projects/1/views/1)
 
-## Entregas semana 6
-
-[Instrucciones ejecución Experimentos de Resiliencia HU021](https://github.com/augusto-romero-arango/ProyectoIntegrador1/blob/main/experimento-hu021/README.md)
-
-[Resultados Experimentos de Resiliencia HU021](https://github.com/user-attachments/files/19153490/Resultados_Experimentos_resiliencia_hu021.pdf)
 
 ## Entregas semana 7
 
@@ -95,4 +90,13 @@ Avances en experimentos y prototipos ux
 [Prototipo aplicación web](https://www.figma.com/proto/TEmk2lMSLS7uUc9sIcqXng/StoreFlow---Grupo-20?node-id=7-355&t=BIugYiJyUna7arIp-1)
 
 [Prototipo aplicación móvil vendedores y clientes](https://www.figma.com/proto/TEmk2lMSLS7uUc9sIcqXng/StoreFlow---Grupo-20?node-id=7-6337&t=BIugYiJyUna7arIp-1)
+
+[Instrucciones ejecución Experimentos de Resiliencia HU021](https://github.com/augusto-romero-arango/ProyectoIntegrador1/blob/main/experimento-hu021/README.md)
+
+[Resultados Experimentos de Resiliencia HU021](https://github.com/user-attachments/files/19153490/Resultados_Experimentos_resiliencia_hu021.pdf)
+
+[Instrucciones ejecución Experimentos de Latencia HU012-HA10](https://github.com/augusto-romero-arango/ProyectoIntegrador1/blob/main/experimento-hu012-ha10/README.md)
+
+[Resultados Experimentos de Latencia HU012-HA10](https://github.com/user-attachments/files/19154430/Resultados_Experimentos_latencia.pdf)
+
 
