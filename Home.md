@@ -99,4 +99,15 @@ Avances en experimentos y prototipos ux
 
 [Resultados Experimentos de Latencia HU012-HA10](https://github.com/user-attachments/files/19154430/Resultados_Experimentos_latencia.pdf)
 
+## Entregas semana 8
+
+[Documento final de arquitectura](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Documento-de-Visi%C3%B3n-de-arquitectura)
+
+[Historias de usuario detalladas primer sprint del Backlog](https://github.com/users/augusto-romero-arango/projects/4/views/8)
+
+[Prototipo difinitvo aplicación web](https://www.figma.com/proto/TEmk2lMSLS7uUc9sIcqXng/StoreFlow---Grupo-20?node-id=7-355&t=BIugYiJyUna7arIp-1)
+
+[Prototipo definitivo aplicación móvil vendedores y clientes](https://www.figma.com/proto/TEmk2lMSLS7uUc9sIcqXng/StoreFlow---Grupo-20?node-id=7-6337&t=BIugYiJyUna7arIp-1)
+
+
 
