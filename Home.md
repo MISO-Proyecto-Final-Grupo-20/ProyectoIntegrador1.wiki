@@ -109,5 +109,7 @@ Avances en experimentos y prototipos ux
 
 [Prototipo definitivo aplicación móvil vendedores y clientes](https://www.figma.com/proto/TEmk2lMSLS7uUc9sIcqXng/StoreFlow---Grupo-20?node-id=7-6337&t=BIugYiJyUna7arIp-1)
 
+[Lecciones aprendidas proyecto integrador 1](https://github.com/augusto-romero-arango/ProyectoIntegrador1/wiki/Lecciones-aprendidas)
+
 
 
